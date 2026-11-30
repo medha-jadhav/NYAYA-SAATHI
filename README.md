@@ -1,20 +1,55 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# ⚖️ NYAYA SAATHI – Your Voice, Your Rights
 
-# Run and deploy your AI Studio app
+### Making Legal Assistance Accessible to Everyone
 
-This contains everything you need to run your app locally.
+NYAYA SAATHI is a voice-first AI-powered legal assistance platform designed to help underserved communities understand their legal rights and access basic legal guidance in their preferred Indian language.
 
-View your app in AI Studio: https://ai.studio/apps/67f7cf68-4c3a-4a5a-8b78-f629a2badbd1
+## 🚨 Problem
 
-## Run Locally
+Many people in India struggle to access legal assistance because of high consultation costs, language barriers, limited legal awareness, complex procedures and low literacy levels.
 
-**Prerequisites:**  Node.js
+## 💡 Our Solution
 
+NYAYA SAATHI makes legal guidance more accessible through a simple, voice-based AI experience. Users can explain their problems naturally and receive easy-to-understand responses in their preferred language.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## ✨ Key Features
+
+- 🌐 **Multilingual Support:** Communicate in Telugu, Hindi, Marathi and English.
+- 🎙️ **Voice-First Interaction:** Explain legal problems by speaking instead of typing.
+- 🤖 **AI Legal Assistant:** Get basic legal information and guidance.
+- ⚖️ **AI Lawyer Consultation:** A lawyer-style conversational interface for discussing legal concerns.
+- 📄 **Complaint Drafting:** Generate basic complaint drafts and understand documentation.
+- 🧭 **Next-Step Guidance:** Learn about possible actions and available legal aid.
+
+## 🎯 Target Users
+
+- Low-income families
+- Daily-wage and domestic workers
+- Women seeking legal awareness
+- People with limited literacy
+- Rural and underserved communities
+
+## 🛠️ Technology Stack
+
+- Frontend: [Add your actual frontend framework]
+- AI: Google Gemini API
+- Voice Interaction: Browser-supported speech technologies
+- Development: Google AI Studio
+
+## 🚀 Vision
+
+Our vision is to make basic legal awareness and guidance accessible to everyone, regardless of their income, education or language.
+
+## ⚠️ Disclaimer
+
+NYAYA SAATHI is an AI-based legal information and assistance prototype. It does not replace a qualified lawyer or provide guaranteed legal outcomes. Users should consult qualified legal professionals for case-specific advice.
+
+## 👩‍💻 Project
+
+**Project Name:** NYAYA SAATHI  
+**Tagline:** Your Voice, Your Rights  
+**Category:** AI for Social Impact
+
+---
+
+*Built with the vision of making justice more accessible, one voice at a time.*
