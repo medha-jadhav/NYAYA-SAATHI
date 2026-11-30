@@ -1,0 +1,6 @@
+{
+  "name": "NYAYA SAATHI – Your Voice, Your Rights",
+  "description": "Voice-first Indian legal information and complaint-drafting assistant supporting Telugu, Hindi, Marathi, and English.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
